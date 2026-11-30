@@ -105,3 +105,4 @@
 | 2026-11-27 | Arrays (Candy) | Hard | OOP, Computer Architecture, System Design Basics | November-2026/27.md | 96 |
 | 2026-11-28 | Sorting/Searching (Kth Largest Element in an Array) | Medium | Operating Systems, DBMS, System Design Basics | November-2026/28.md | 97 |
 | 2026-11-29 | Dynamic Programming (Interleaving String) | Hard | OOP, Computer Networks, Computer Architecture | November-2026/29.md | 98 |
+| 2026-11-30 | Linked Lists (Sort List) | Medium | Operating Systems, Computer Networks, DBMS | November-2026/30.md | 99 |
