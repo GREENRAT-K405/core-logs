@@ -107,3 +107,4 @@
 | 2026-11-29 | Dynamic Programming (Interleaving String) | Hard | OOP, Computer Networks, Computer Architecture | November-2026/29.md | 98 |
 | 2026-11-30 | Linked Lists (Sort List) | Medium | Operating Systems, Computer Networks, DBMS | November-2026/30.md | 99 |
 | 2026-12-01 | Stacks/Queues (Largest Rectangle in Histogram) | Hard | Operating Systems, Computer Architecture, OOP | December-2026/01.md | 100 |
+| 2026-12-02 | Recursion/Backtracking (Word Search) | Medium | Computer Networks, DBMS, System Design Basics | December-2026/02.md | 101 |
