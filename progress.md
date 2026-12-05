@@ -110,3 +110,4 @@
 | 2026-12-02 | Recursion/Backtracking (Word Search) | Medium | Computer Networks, DBMS, System Design Basics | December-2026/02.md | 101 |
 | 2026-12-03 | Graphs (Critical Connections in a Network) | Hard | OOP, Computer Networks, Computer Architecture | December-2026/03.md | 102 |
 | 2026-12-04 | Trees (Kth Smallest Element in a BST) | Medium | Operating Systems, OOP, DBMS | December-2026/04.md | 103 |
+| 2026-12-05 | Greedy (Course Schedule III) | Hard | System Design Basics, Computer Architecture, DBMS | December-2026/05.md | 104 |
