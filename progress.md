@@ -113,3 +113,4 @@
 | 2026-12-05 | Greedy (Course Schedule III) | Hard | System Design Basics, Computer Architecture, DBMS | December-2026/05.md | 104 |
 | 2026-12-06 | Bit Manipulation (Divide Two Integers) | Medium | Operating Systems, Computer Networks, DBMS | December-2026/06.md | 105 |
 | 2026-12-07 | Hashing/Maps (Subarrays with K Different Integers) | Hard | OOP, Computer Networks, System Design Basics | December-2026/07.md | 106 |
+| 2026-12-08 | Strings (Longest Repeating Character Replacement) | Medium | Operating Systems, System Design Basics, Computer Architecture | December-2026/08.md | 107 |
