@@ -115,3 +115,4 @@
 | 2026-12-07 | Hashing/Maps (Subarrays with K Different Integers) | Hard | OOP, Computer Networks, System Design Basics | December-2026/07.md | 106 |
 | 2026-12-08 | Strings (Longest Repeating Character Replacement) | Medium | Operating Systems, System Design Basics, Computer Architecture | December-2026/08.md | 107 |
 | 2026-12-09 | Dynamic Programming (Maximum Profit in Job Scheduling) | Hard | Computer Networks, DBMS, Computer Architecture | December-2026/09.md | 108 |
+| 2026-12-10 | Arrays (Subarray Sum Equals K) | Medium | Operating Systems, DBMS, OOP | December-2026/10.md | 109 |
