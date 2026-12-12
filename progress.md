@@ -117,3 +117,4 @@
 | 2026-12-09 | Dynamic Programming (Maximum Profit in Job Scheduling) | Hard | Computer Networks, DBMS, Computer Architecture | December-2026/09.md | 108 |
 | 2026-12-10 | Arrays (Subarray Sum Equals K) | Medium | Operating Systems, DBMS, OOP | December-2026/10.md | 109 |
 | 2026-12-11 | Sorting/Searching (Reverse Pairs) | Hard | Operating Systems, Computer Networks, System Design Basics | December-2026/11.md | 110 |
+| 2026-12-12 | Linked Lists (Reorder List) | Medium | DBMS, Computer Architecture, System Design Basics | December-2026/12.md | 111 |
