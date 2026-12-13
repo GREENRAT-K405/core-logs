@@ -118,3 +118,4 @@
 | 2026-12-10 | Arrays (Subarray Sum Equals K) | Medium | Operating Systems, DBMS, OOP | December-2026/10.md | 109 |
 | 2026-12-11 | Sorting/Searching (Reverse Pairs) | Hard | Operating Systems, Computer Networks, System Design Basics | December-2026/11.md | 110 |
 | 2026-12-12 | Linked Lists (Reorder List) | Medium | DBMS, Computer Architecture, System Design Basics | December-2026/12.md | 111 |
+| 2026-12-13 | Stacks/Queues (Sliding Window Maximum) | Hard | OOP, Computer Networks, Operating Systems | December-2026/13.md | 112 |
