@@ -121,3 +121,4 @@
 | 2026-12-13 | Stacks/Queues (Sliding Window Maximum) | Hard | OOP, Computer Networks, Operating Systems | December-2026/13.md | 112 |
 | 2026-12-14 | Recursion/Backtracking (Palindrome Partitioning) | Medium | DBMS, Computer Architecture, Operating Systems | December-2026/14.md | 113 |
 | 2026-12-15 | Graphs (Alien Dictionary) | Hard | OOP, Computer Networks, System Design Basics | December-2026/15.md | 114 |
+| 2026-12-16 | Trees (Maximum Width of Binary Tree) | Medium | Operating Systems, Computer Architecture, System Design Basics | December-2026/16.md | 115 |
