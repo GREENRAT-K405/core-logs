@@ -122,3 +122,4 @@
 | 2026-12-14 | Recursion/Backtracking (Palindrome Partitioning) | Medium | DBMS, Computer Architecture, Operating Systems | December-2026/14.md | 113 |
 | 2026-12-15 | Graphs (Alien Dictionary) | Hard | OOP, Computer Networks, System Design Basics | December-2026/15.md | 114 |
 | 2026-12-16 | Trees (Maximum Width of Binary Tree) | Medium | Operating Systems, Computer Architecture, System Design Basics | December-2026/16.md | 115 |
+| 2026-12-17 | Greedy (IPO - Maximize Capital) | Hard | DBMS, OOP, Computer Networks | December-2026/17.md | 116 |
