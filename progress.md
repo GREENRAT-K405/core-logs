@@ -124,3 +124,4 @@
 | 2026-12-16 | Trees (Maximum Width of Binary Tree) | Medium | Operating Systems, Computer Architecture, System Design Basics | December-2026/16.md | 115 |
 | 2026-12-17 | Greedy (IPO - Maximize Capital) | Hard | DBMS, OOP, Computer Networks | December-2026/17.md | 116 |
 | 2026-12-18 | Linked Lists (Copy List with Random Pointer) | Medium | Operating Systems, DBMS, System Design Basics | December-2026/18.md | 117 |
+| 2026-12-19 | Bit Manipulation (Smallest Sufficient Team) | Hard | Computer Networks, Computer Architecture, OOP | December-2026/19.md | 118 |
