@@ -126,3 +126,4 @@
 | 2026-12-18 | Linked Lists (Copy List with Random Pointer) | Medium | Operating Systems, DBMS, System Design Basics | December-2026/18.md | 117 |
 | 2026-12-19 | Bit Manipulation (Smallest Sufficient Team) | Hard | Computer Networks, Computer Architecture, OOP | December-2026/19.md | 118 |
 | 2026-12-20 | Hashing/Maps (Insert Delete GetRandom O(1)) | Medium | DBMS, Computer Networks, System Design Basics | December-2026/20.md | 119 |
+| 2026-12-21 | Strings (Minimum Window Substring) | Hard | Operating Systems, Computer Architecture, System Design Basics | December-2026/21.md | 120 |
