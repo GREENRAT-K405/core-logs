@@ -127,3 +127,4 @@
 | 2026-12-19 | Bit Manipulation (Smallest Sufficient Team) | Hard | Computer Networks, Computer Architecture, OOP | December-2026/19.md | 118 |
 | 2026-12-20 | Hashing/Maps (Insert Delete GetRandom O(1)) | Medium | DBMS, Computer Networks, System Design Basics | December-2026/20.md | 119 |
 | 2026-12-21 | Strings (Minimum Window Substring) | Hard | Operating Systems, Computer Architecture, System Design Basics | December-2026/21.md | 120 |
+| 2026-12-22 | Dynamic Programming (Longest Palindromic Subsequence) | Medium | Operating Systems, DBMS, OOP | December-2026/22.md | 121 |
