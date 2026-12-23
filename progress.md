@@ -128,3 +128,4 @@
 | 2026-12-20 | Hashing/Maps (Insert Delete GetRandom O(1)) | Medium | DBMS, Computer Networks, System Design Basics | December-2026/20.md | 119 |
 | 2026-12-21 | Strings (Minimum Window Substring) | Hard | Operating Systems, Computer Architecture, System Design Basics | December-2026/21.md | 120 |
 | 2026-12-22 | Dynamic Programming (Longest Palindromic Subsequence) | Medium | Operating Systems, DBMS, OOP | December-2026/22.md | 121 |
+| 2026-12-23 | Arrays (Median of Two Sorted Arrays) | Hard | Operating Systems, Computer Networks, Computer Architecture | December-2026/23.md | 122 |
