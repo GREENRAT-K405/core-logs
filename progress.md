@@ -131,3 +131,4 @@
 | 2026-12-23 | Arrays (Median of Two Sorted Arrays) | Hard | Operating Systems, Computer Networks, Computer Architecture | December-2026/23.md | 122 |
 | 2026-12-24 | Sorting/Searching (Kth Largest Element in an Array) | Medium | DBMS, OOP, System Design Basics | December-2026/24.md | 123 |
 | 2026-12-25 | Stacks/Queues (Largest Rectangle in Histogram) | Hard | Computer Networks, OOP, System Design Basics | December-2026/25.md | 124 |
+| 2026-12-26 | Trees (Vertical Order Traversal of a Binary Tree) | Medium | Operating Systems, Computer Networks, Computer Architecture | December-2026/26.md | 125 |
