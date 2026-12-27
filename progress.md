@@ -132,3 +132,4 @@
 | 2026-12-24 | Sorting/Searching (Kth Largest Element in an Array) | Medium | DBMS, OOP, System Design Basics | December-2026/24.md | 123 |
 | 2026-12-25 | Stacks/Queues (Largest Rectangle in Histogram) | Hard | Computer Networks, OOP, System Design Basics | December-2026/25.md | 124 |
 | 2026-12-26 | Trees (Vertical Order Traversal of a Binary Tree) | Medium | Operating Systems, Computer Networks, Computer Architecture | December-2026/26.md | 125 |
+| 2026-12-27 | Recursion/Backtracking (Remove Invalid Parentheses) | Hard | DBMS, Computer Architecture, System Design Basics | December-2026/27.md | 126 |
