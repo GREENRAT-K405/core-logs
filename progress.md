@@ -136,3 +136,4 @@
 | 2026-12-28 | Graphs (Word Ladder II) | Hard | Operating Systems, Computer Networks, OOP | December-2026/28.md | 127 |
 | 2026-12-29 | Linked Lists (Reverse Nodes in k-Group) | Hard | Operating Systems, DBMS, Computer Architecture | December-2026/29.md | 128 |
 | 2026-12-30 | Greedy (Minimum Number of Arrows to Burst Balloons) | Medium | Operating Systems, OOP, System Design Basics | December-2026/30.md | 129 |
+| 2026-12-31 | Bit Manipulation (Maximum XOR of Two Numbers in an Array) | Hard | Computer Networks, DBMS, Computer Architecture | December-2026/31.md | 130 |
