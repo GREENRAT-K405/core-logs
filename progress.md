@@ -138,3 +138,4 @@
 | 2026-12-30 | Greedy (Minimum Number of Arrows to Burst Balloons) | Medium | Operating Systems, OOP, System Design Basics | December-2026/30.md | 129 |
 | 2026-12-31 | Bit Manipulation (Maximum XOR of Two Numbers in an Array) | Hard | Computer Networks, DBMS, Computer Architecture | December-2026/31.md | 130 |
 | 2027-01-01 | Dynamic Programming (Regular Expression Matching) | Hard | Computer Networks, OOP, System Design Basics | January-2027/01.md | 131 |
+| 2027-01-02 | Hashing/Maps (Contiguous Array) | Medium | DBMS, Computer Architecture, System Design Basics | January-2027/02.md | 132 |
